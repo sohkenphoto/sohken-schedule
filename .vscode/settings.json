@@ -1,0 +1,177 @@
+{
+  "files.watcherExclude": {
+    "/.git/objects/": true,
+    "/.git/subtree-cache/": true,
+    "/node_modules/": true,
+    "/.next/": true,
+    "/.cache/": true,
+    "**/.git/**": true,
+    "**/.histroy/**": true,
+    "**/.ipynb_checkpoints/**": true,
+    "**/node_modules/**": true,
+    "**/out/**": true,
+    "**/.turbo/**": true,
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/*/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/.vscode/**": true,
+    "**/coverage/**": true,
+    "**/__generated__/**": true,
+    "**/tmp/**": true,
+    "**/.cache/**": true
+  },
+
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.autoSave": "onFocusChange",
+  "editor.wordWrap": "on",
+  "workbench.editorAssociations": {
+    "*.sqlite3": "default",
+    "*.dump": "default"
+  },
+  "liveServer.settings.donotShowInfoMsg": true,
+  "emmet.excludeLanguages": ["markdown"],
+  "emmet.variables": {
+    "lang": "ja"
+  },
+  "editor.renderControlCharacters": true,
+  "editor.renderWhitespace": "all",
+  "html.format.indentInnerHtml": true,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "liveServer.settings.donotVerifyTags": true,
+  "workbench.activityBar.iconClickBehavior": "focus",
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.js": "javascript",
+    "*.tsx": "typescriptreact",
+    "*.prisma": "prisma",
+    ".vercelignore": "ignore",
+    "*.sql": "sql"
+  },
+  "editor.tabSize": 1,
+  "editor.fontSize": 10,
+  "workbench.iconTheme": "vscode-icons",
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[scss]": {
+    "editor.defaultFormatter": "sibiraj-s.vscode-scss-formatter"
+  },
+  "javascript.preferences.importModuleSpecifier": "non-relative",
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  "[dockercompose]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "[css]": {
+    "editor.defaultFormatter": "aeschli.vscode-css-formatter"
+  },
+  "window.commandCenter": true,
+  "debug.javascript.unmapMissingSources": true,
+  "git.openRepositoryInParentFolders": "never",
+  "editor.inlineSuggest.enabled": true,
+  "editor.inlineSuggest.showToolbar": "always",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.largeFileOptimizations": false,
+  "[typescript]": {
+    "editor.autoIndent": "full",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.minimap.enabled": false,
+  "workbench.colorTheme": "Default Dark+",
+  "vsicons.dontShowNewVersionMessage": true,
+  "editor.accessibilitySupport": "off",
+  "cursor.cpp.disabledLanguages": ["plaintext", "markdown", "scminput"],
+  "window.zoomLevel": 1,
+  "window.confirmSaveUntitledWorkspace": false,
+  "prisma.showPrismaDataPlatformNotification": false,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "[prisma]": {},
+  "search.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/__pycache__": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.next/**": true,
+    "**/dist/**": true,
+    "**/coverage/**": true,
+    "**/souken/**": true,
+    "**/QRBP/**": true,
+    "**/oktpas/**": true,
+    "**/shinren/**": true,
+    "**/ucar/**": true,
+    "**/ucarSearch/**": true,
+    "**/roken/**": true,
+    "**/Approvement/**": true,
+    "**/masterkey/**": true,
+    "**/sankosha/**": true,
+    "**/yoshinari/**": true,
+    "**/Keihi/**": true,
+    "**/Sara/**": true,
+    "**/Advantage/**": true,
+    "**/CoLab/**": true,
+    "**/Grouping/**": true,
+    "**/KM/**": true,
+    "**/achievement/**": true,
+    "**/aquapot/**": true,
+    "**/edu/**": true,
+    "**/keihi/**": true,
+    "**/kickswrap/**": true,
+    "**/page/**": true,
+    "**/sara/**": true,
+    "**/shinsei/**": true,
+    "**/stock/**": true,
+    "**/tmp/**": true,
+    "**/health/**": true,
+    "**/tbm/**": true
+  },
+  "typescript.tsserver.log": "off",
+  "typescript.tsserver.maxTsServerMemory": 4096,
+  "typescript.preferences.includePackageJsonAutoImports": "off",
+  "typescript.suggest.autoImports": true,
+  "typescript.suggest.includeAutomaticOptionalChainCompletions": false,
+  "typescript.workspaceSymbols.scope": "currentProject",
+  "typescript.preferences.autoImportFileExcludePatterns": [
+    "Advantage",
+    "CoLab",
+    "Grouping",
+    "KM",
+    "Sara",
+    "achievement",
+    "aquapot",
+    "edu",
+    "health",
+    "keihi",
+    "kickswrap",
+    "page",
+    "shinsei",
+    "stock",
+    "tbm",
+    "tmp"
+  ],
+  "editor.stickyScroll.enabled": false,
+  "workbench.activityBar.location": "default",
+  "database-client.autoSync": true
+}
