@@ -1,4 +1,5 @@
 import {Server} from 'socket.io'
+//
 
 // セッション状態を保持するためのオブジェクト
 const sessionState: Record<string, {slideIndex: number; slides: any[]}> = {}
